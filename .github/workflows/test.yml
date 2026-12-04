@@ -21,6 +21,7 @@ jobs:
           assert m, "bad frontmatter"
           assert m.group(1) == "ship-or-kill", m.group(1)
           assert len(m.group(2)) <= 1024, len(m.group(2))
+          assert ": " not in m.group(2), "colon-space breaks the YAML header"
           bad = [str(p) for p in pathlib.Path(".").rglob("*")
                  if p.is_file() and ".git" not in p.parts and p.suffix in {".md", ".py", ".yaml", ".json"}
                  and "—" in p.read_text(encoding="utf-8")]
