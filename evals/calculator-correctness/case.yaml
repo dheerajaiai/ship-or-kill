@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: calculator-correctness
+expected_outcome: |
+  Numbers match the bundled calculator: PERT sum 30.0 hours, critical path A, B, D of 24.0 hours, load ratio 1.25 RED.

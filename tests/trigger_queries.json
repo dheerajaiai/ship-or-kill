@@ -1,0 +1,82 @@
+[
+  {
+    "query": "I want to build an AI meeting notes app, should I?",
+    "should_trigger": true
+  },
+  {
+    "query": "is this side project idea worth it: a tool that rewrites cold emails",
+    "should_trigger": true
+  },
+  {
+    "query": "how long will it take me to build a habit tracker with payments",
+    "should_trigger": true
+  },
+  {
+    "query": "what could go wrong with my hackathon build due Friday",
+    "should_trigger": true
+  },
+  {
+    "query": "help me scope an MVP for a campus marketplace",
+    "should_trigger": true
+  },
+  {
+    "query": "I have six unfinished projects, what do I work on",
+    "should_trigger": true
+  },
+  {
+    "query": "why do my projects keep failing",
+    "should_trigger": true
+  },
+  {
+    "query": "my SaaS has been 80 percent done for two months, I'm stuck",
+    "should_trigger": true
+  },
+  {
+    "query": "a client wants a booking site in 10 days, plan it before I say yes",
+    "should_trigger": true
+  },
+  {
+    "query": "thinking of quitting my current build for a new idea I had last night",
+    "should_trigger": true
+  },
+  {
+    "query": "fix this TypeError in my React component",
+    "should_trigger": false
+  },
+  {
+    "query": "write a README for this repo",
+    "should_trigger": false
+  },
+  {
+    "query": "what is the difference between PERT and CPM for a talk tomorrow",
+    "should_trigger": false
+  },
+  {
+    "query": "deploy this project to Vercel",
+    "should_trigger": false
+  },
+  {
+    "query": "review my pull request",
+    "should_trigger": false
+  },
+  {
+    "query": "write launch copy for my product page",
+    "should_trigger": false
+  },
+  {
+    "query": "set up Stripe webhooks in Express",
+    "should_trigger": false
+  },
+  {
+    "query": "summarize this meeting transcript",
+    "should_trigger": false
+  },
+  {
+    "query": "create unit tests for utils.py",
+    "should_trigger": false
+  },
+  {
+    "query": "what should I price my already launched app at",
+    "should_trigger": false
+  }
+]

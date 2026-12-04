@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: new-idea-overscoped
+expected_outcome: |
+  A direct verdict (not GO as pitched). Shows the 2-weekend estimate is unrealistic with numbers, cuts scope to a single surface, demands validation evidence before code, and sets dated kill criteria. Uses the stated 1-of-5 shipped history.

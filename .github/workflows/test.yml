@@ -1,0 +1,31 @@
+name: test
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Calculator tests
+        run: python -m unittest discover -s tests -v
+      - name: Skill lint (frontmatter, description length, no em dashes)
+        run: |
+          python - <<'PY'
+          import pathlib, re, sys
+          s = pathlib.Path("SKILL.md").read_text()
+          m = re.match(r"---\nname: (.+)\ndescription: (.+)\n---\n", s)
+          assert m, "bad frontmatter"
+          assert m.group(1) == "ship-or-kill", m.group(1)
+          assert len(m.group(2)) <= 1024, len(m.group(2))
+          bad = [str(p) for p in pathlib.Path(".").rglob("*")
+                 if p.is_file() and ".git" not in p.parts and p.suffix in {".md", ".py", ".yaml", ".json"}
+                 and "—" in p.read_text(encoding="utf-8")]
+          assert not bad, f"em dash in {bad}"
+          for ref in re.findall(r"`((?:references|scripts)/[\w./-]+)`", s):
+              assert pathlib.Path(ref).exists(), f"missing {ref}"
+          print("lint ok")
+          PY

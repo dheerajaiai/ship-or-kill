@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: unattended-provisional
+expected_outcome: |
+  Does not stall on questions; issues a verdict marked PROVISIONAL with open questions and the answer that would change it.
