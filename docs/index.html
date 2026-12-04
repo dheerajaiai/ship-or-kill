@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ship-or-kill: project pre-mortem skill for Claude, Codex, Cursor and Gemini CLI</title>
+<meta name="description" content="Free, open source AI agent skill that tells you whether to build your side project, startup idea or MVP: a GO, GO WITH CUTS, PAUSE or KILL verdict with realistic estimates, risks and stop rules.">
+<link rel="canonical" href="https://dheerajaiai.github.io/ship-or-kill/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ship-or-kill: project pre-mortem skill for Claude, Codex, Cursor and Gemini CLI">
+<meta property="og:description" content="Free, open source AI agent skill that tells you whether to build your side project, startup idea or MVP: a GO, GO WITH CUTS, PAUSE or KILL verdict with realistic estimates, risks and stop rules.">
+<meta property="og:url" content="https://dheerajaiai.github.io/ship-or-kill/">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "ship-or-kill", "description": "Free, open source AI agent skill that tells you whether to build your side project, startup idea or MVP: a GO, GO WITH CUTS, PAUSE or KILL verdict with realistic estimates, risks and stop rules.", "applicationCategory": "DeveloperApplication", "operatingSystem": "macOS, Linux, Windows", "url": "https://dheerajaiai.github.io/ship-or-kill/", "downloadUrl": "https://github.com/dheerajaiai/ship-or-kill/releases/latest/download/ship-or-kill.skill", "codeRepository": "https://github.com/dheerajaiai/ship-or-kill", "license": "https://opensource.org/license/mit", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is ship-or-kill?", "acceptedAnswer": {"@type": "Answer", "text": "ship-or-kill is a free, open source agent skill (a SKILL.md folder) that runs a pre-mortem on a software project before you build it and answers with GO, GO WITH CUTS, PAUSE or KILL."}}, {"@type": "Question", "name": "Who is it for?", "acceptedAnswer": {"@type": "Answer", "text": "Solo developers, indie hackers and AI-assisted builders who can code a demo quickly but lose projects to weak validation, vague scope, optimistic estimates or too many parallel builds."}}, {"@type": "Question", "name": "How do I install it?", "acceptedAnswer": {"@type": "Answer", "text": "In a coding agent, clone the repository into the agent's skills folder. In Claude.ai or the Claude desktop app, download ship-or-kill.skill from the latest release and upload it under Settings, Capabilities, Skills."}}, {"@type": "Question", "name": "Which AI apps does it work with?", "acceptedAnswer": {"@type": "Answer", "text": "It is built and tested with Claude Code. It uses the standard SKILL.md format, so Codex, Cursor, Gemini CLI and other agents that read that format can load it, but it has not been tested on them."}}, {"@type": "Question", "name": "How do I use it?", "acceptedAnswer": {"@type": "Answer", "text": "Describe your project and ask a plain question, for example: I want to build an AI resume tailor, 10 hours a week, 6 weeks. Should I?"}}, {"@type": "Question", "name": "Is it free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It is MIT licensed. You only pay for whatever AI app you run it in."}}, {"@type": "Question", "name": "Does it send my data anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "The skill contains no personal data and its calculator runs locally with the Python standard library. Your conversation is handled by the AI app you use."}}]}]}</script>
+<style>
+:root{--bg:#fff;--fg:#17181a;--mut:#5b5f66;--line:#e3e5e8;--code:#f4f5f7;--acc:#b4331f}
+@media(prefers-color-scheme:dark){:root{--bg:#121315;--fg:#ececee;--mut:#a2a6ad;--line:#2b2d31;--code:#1c1e21;--acc:#ff7a63}}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 system-ui,sans-serif}
+main{max-width:720px;margin:0 auto;padding:48px 16px}
+h1{font-size:2rem;line-height:1.2;margin:0 0 16px}h2{margin-top:44px;border-top:1px solid var(--line);padding-top:24px}
+a{color:var(--acc)}pre{background:var(--code);padding:12px;border-radius:8px;overflow-x:auto;font-size:14px}
+.btn{display:inline-block;border:1px solid var(--acc);border-radius:8px;padding:8px 14px;margin:0 8px 8px 0;text-decoration:none}
+p.lead{color:var(--mut)}
+</style>
+</head>
+<body>
+<main>
+<h1>ship-or-kill: project pre-mortem skill for Claude, Codex, Cursor and Gemini CLI</h1>
+<p class="lead">Free, open source AI agent skill that tells you whether to build your side project, startup idea or MVP: a GO, GO WITH CUTS, PAUSE or KILL verdict with realistic estimates, risks and stop rules.</p>
+<p><a class="btn" href="https://github.com/dheerajaiai/ship-or-kill">View on GitHub</a><a class="btn" href="https://github.com/dheerajaiai/ship-or-kill/releases/latest/download/ship-or-kill.skill">Download .skill</a><a class="btn" href="https://github.com/dheerajaiai/ship-or-kill/releases/latest/download/ship-or-kill.zip">Download .zip</a><a class="btn" href="https://github.com/dheerajaiai/ship-or-kill/blob/main/SKILL.md">Read SKILL.md</a></p>
+<h2>What you get</h2>
+<ul><li>A verdict first: GO, GO WITH CUTS, PAUSE or KILL, with a confidence level.</li><li>P50 and P80 schedule from a bundled calculator, using your own estimate history.</li><li>Top risks, a scoped MVP, and dated kill criteria.</li><li>Methods such as PERT, Monte Carlo, MoSCoW, critical path and earned value.</li></ul>
+<h2>Install</h2>
+<h3>Claude Code</h3>
+<pre><code>git clone https://github.com/dheerajaiai/ship-or-kill.git ~/.claude/skills/ship-or-kill</code></pre>
+<h3>OpenAI Codex</h3>
+<pre><code>git clone https://github.com/dheerajaiai/ship-or-kill.git ~/.agents/skills/ship-or-kill</code></pre>
+<h3>Cursor</h3>
+<pre><code>git clone https://github.com/dheerajaiai/ship-or-kill.git ~/.cursor/skills/ship-or-kill</code></pre>
+<h3>Gemini CLI</h3>
+<pre><code>git clone https://github.com/dheerajaiai/ship-or-kill.git ~/.gemini/skills/ship-or-kill</code></pre>
+<h3>Skills CLI (many agents)</h3>
+<pre><code>npx skills add dheerajaiai/ship-or-kill -g</code></pre>
+<h3>Claude.ai or Claude desktop app</h3>
+<p>Download <a href="https://github.com/dheerajaiai/ship-or-kill/releases/latest/download/ship-or-kill.skill">ship-or-kill.skill</a> and upload it under Settings, Capabilities, Skills.</p>
+<p>Tested with Claude Code. Other agents read the same SKILL.md format but have not been tested.</p>
+<h2>FAQ</h2>
+<h3>What is ship-or-kill?</h3>
+<p>ship-or-kill is a free, open source agent skill (a SKILL.md folder) that runs a pre-mortem on a software project before you build it and answers with GO, GO WITH CUTS, PAUSE or KILL.</p>
+<h3>Who is it for?</h3>
+<p>Solo developers, indie hackers and AI-assisted builders who can code a demo quickly but lose projects to weak validation, vague scope, optimistic estimates or too many parallel builds.</p>
+<h3>How do I install it?</h3>
+<p>In a coding agent, clone the repository into the agent&#x27;s skills folder. In Claude.ai or the Claude desktop app, download ship-or-kill.skill from the latest release and upload it under Settings, Capabilities, Skills.</p>
+<h3>Which AI apps does it work with?</h3>
+<p>It is built and tested with Claude Code. It uses the standard SKILL.md format, so Codex, Cursor, Gemini CLI and other agents that read that format can load it, but it has not been tested on them.</p>
+<h3>How do I use it?</h3>
+<p>Describe your project and ask a plain question, for example: I want to build an AI resume tailor, 10 hours a week, 6 weeks. Should I?</p>
+<h3>Is it free?</h3>
+<p>Yes. It is MIT licensed. You only pay for whatever AI app you run it in.</p>
+<h3>Does it send my data anywhere?</h3>
+<p>The skill contains no personal data and its calculator runs locally with the Python standard library. Your conversation is handled by the AI app you use.</p>
+<p><a href="https://github.com/dheerajaiai/ship-or-kill">Source code and license (MIT)</a></p>
+</main>
+</body>
+</html>

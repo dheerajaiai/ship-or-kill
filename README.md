@@ -1,8 +1,52 @@
-# ship-or-kill
+# ship-or-kill: project pre-mortem skill for Claude, Codex, Cursor and Gemini CLI
 
-A Claude skill that predicts why a software project will fail **before** it is built. It is made for solo developers and AI-assisted builders ("vibecoders") who are strong on tech but keep losing projects to planning problems: building before validating, a fuzzy end product, optimistic estimates, too many parallel projects, and no stopping rule.
+**ship-or-kill tells you whether to build your project, before you build it.** Free, open source AI agent skill that tells you whether to build your side project, startup idea or MVP: a GO, GO WITH CUTS, PAUSE or KILL verdict with realistic estimates, risks and stop rules.
 
-It runs a structured pre-mortem using frameworks from standard textbooks on software project management, software engineering and management, computes the numbers with a bundled calculator, and returns a one-page brief that starts with a verdict.
+[Website](https://dheerajaiai.github.io/ship-or-kill/) | [Download .skill](https://github.com/dheerajaiai/ship-or-kill/releases/latest/download/ship-or-kill.skill) | [Download .zip](https://github.com/dheerajaiai/ship-or-kill/releases/latest/download/ship-or-kill.zip) | [SKILL.md](SKILL.md) | [Releases](https://github.com/dheerajaiai/ship-or-kill/releases)
+
+It is made for solo developers, indie hackers and AI-assisted builders ("vibecoders") who are strong on tech but keep losing projects to planning problems: building before validating, a fuzzy end product, optimistic estimates, too many parallel projects, and no stopping rule.
+
+It runs a structured pre-mortem using frameworks from standard textbooks on software project management, software engineering and management, computes the numbers with a bundled calculator, and starts every answer with a verdict.
+
+## Quick install
+
+**Claude Code**
+
+```bash
+git clone https://github.com/dheerajaiai/ship-or-kill.git ~/.claude/skills/ship-or-kill
+```
+
+**OpenAI Codex**
+
+```bash
+git clone https://github.com/dheerajaiai/ship-or-kill.git ~/.agents/skills/ship-or-kill
+```
+
+**Cursor**
+
+```bash
+git clone https://github.com/dheerajaiai/ship-or-kill.git ~/.cursor/skills/ship-or-kill
+```
+
+**Gemini CLI**
+
+```bash
+git clone https://github.com/dheerajaiai/ship-or-kill.git ~/.gemini/skills/ship-or-kill
+```
+
+**Skills CLI (many agents)**
+
+```bash
+npx skills add dheerajaiai/ship-or-kill -g
+```
+
+**Claude.ai or Claude desktop app:** download [ship-or-kill.skill](https://github.com/dheerajaiai/ship-or-kill/releases/latest/download/ship-or-kill.skill) and upload it under Settings, Capabilities, Skills.
+
+**Any other AI chat app:** download the [.zip](https://github.com/dheerajaiai/ship-or-kill/releases/latest/download/ship-or-kill.zip), attach `SKILL.md` and the `references` folder files, and ask it to follow `SKILL.md`. The calculator only runs if the app can execute Python.
+
+Tested with Claude Code. Other agents read the same `SKILL.md` format but have not been tested. To update a cloned install, run `git pull` inside its folder. The calculator needs Python 3.8 or newer and no packages.
+
+Then ask something like: "I want to build an AI resume tailor with Stripe and a Chrome extension. 10 hours a week, 6 weeks. Should I?"
 
 ## What you get
 
@@ -24,20 +68,6 @@ Gates run in order and stop at the first RED.
 ## Personalization
 
 The skill ships with no personal data. At run time it builds a Builder Profile from, in order: memory or profile content already in context, past-chat search (if the host provides it), the current message, and an adaptive interview as a fallback: the skill keeps asking rounds of high-value questions until every decision-critical input is known, and only then issues a verdict with a confidence level (High, Medium, or PROVISIONAL if the user cannot answer). It derives a personal slip multiplier from your estimate history and names your recurring failure pattern in the brief. Details are in `references/personalization.md`.
-
-## Install
-
-**Claude Code**
-
-```bash
-git clone https://github.com/dheerajaiai/ship-or-kill.git ~/.claude/skills/ship-or-kill
-```
-
-**Claude.ai or Claude desktop**: download `ship-or-kill.skill` from the latest [release](https://github.com/dheerajaiai/ship-or-kill/releases) and upload it under Settings, Capabilities, Skills.
-
-To update a Claude Code install, run `git pull` inside `~/.claude/skills/ship-or-kill`. The calculator needs Python 3.8 or newer and no packages.
-
-Then ask something like: "I want to build an AI resume tailor with Stripe and a Chrome extension. 10 hours a week, 6 weeks. Should I?"
 
 ## Calculator
 
@@ -95,6 +125,36 @@ Behavior cases run with `claude plugin eval` and judged by a model, so treat a d
 | new idea, over-scoped | 0.96 | 3 |
 
 The first three rows were run before the last small wording edit. Short answers target about 600 words but often run to 700 to 780. In a triggering test of 20 requests (one run each, on one machine), the skill started on 10 of 10 that should start it and on 0 of 10 that should not; the description was tuned on those same requests.
+
+## FAQ
+
+### What is ship-or-kill?
+
+ship-or-kill is a free, open source agent skill (a SKILL.md folder) that runs a pre-mortem on a software project before you build it and answers with GO, GO WITH CUTS, PAUSE or KILL.
+
+### Who is it for?
+
+Solo developers, indie hackers and AI-assisted builders who can code a demo quickly but lose projects to weak validation, vague scope, optimistic estimates or too many parallel builds.
+
+### How do I install it?
+
+In a coding agent, clone the repository into the agent's skills folder. In Claude.ai or the Claude desktop app, download ship-or-kill.skill from the latest release and upload it under Settings, Capabilities, Skills.
+
+### Which AI apps does it work with?
+
+It is built and tested with Claude Code. It uses the standard SKILL.md format, so Codex, Cursor, Gemini CLI and other agents that read that format can load it, but it has not been tested on them.
+
+### How do I use it?
+
+Describe your project and ask a plain question, for example: I want to build an AI resume tailor, 10 hours a week, 6 weeks. Should I?
+
+### Is it free?
+
+Yes. It is MIT licensed. You only pay for whatever AI app you run it in.
+
+### Does it send my data anywhere?
+
+The skill contains no personal data and its calculator runs locally with the Python standard library. Your conversation is handled by the AI app you use.
 
 ## References
 

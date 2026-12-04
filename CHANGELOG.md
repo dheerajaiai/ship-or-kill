@@ -1,5 +1,10 @@
 # Changelog
 
+## [0.3.2] - 2026-12-05
+
+### Added
+- Install instructions for Claude, Codex, Cursor, Gemini CLI and the skills CLI, a .zip download, a project website and an FAQ.
+
 ## [0.3.1] - 2026-12-05
 
 ### Fixed

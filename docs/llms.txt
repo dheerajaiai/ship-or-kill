@@ -1,0 +1,15 @@
+# ship-or-kill
+
+> Free, open source AI agent skill that tells you whether to build your side project, startup idea or MVP: a GO, GO WITH CUTS, PAUSE or KILL verdict with realistic estimates, risks and stop rules.
+
+- Repository: https://github.com/dheerajaiai/ship-or-kill
+- Skill file: https://raw.githubusercontent.com/dheerajaiai/ship-or-kill/main/SKILL.md
+- Download: https://github.com/dheerajaiai/ship-or-kill/releases/latest/download/ship-or-kill.skill
+
+## Install
+
+- Claude Code: `git clone https://github.com/dheerajaiai/ship-or-kill.git ~/.claude/skills/ship-or-kill`
+- OpenAI Codex: `git clone https://github.com/dheerajaiai/ship-or-kill.git ~/.agents/skills/ship-or-kill`
+- Cursor: `git clone https://github.com/dheerajaiai/ship-or-kill.git ~/.cursor/skills/ship-or-kill`
+- Gemini CLI: `git clone https://github.com/dheerajaiai/ship-or-kill.git ~/.gemini/skills/ship-or-kill`
+- Skills CLI (many agents): `npx skills add dheerajaiai/ship-or-kill -g`
