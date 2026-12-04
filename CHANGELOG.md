@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.3.1] - 2026-12-05
+
+### Fixed
+- Interview replies include a dated kill criterion and name their methods.
+- Portfolio answers state an explicit work-in-progress limit.
+
+### Known issues
+- Short answers often exceed the 700-word cap by up to about 80 words.
+
 ## [0.3.0] - 2026-12-05
 
 ### Changed

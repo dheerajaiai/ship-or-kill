@@ -83,18 +83,18 @@ The first runs the calculator tests (also run on every push). The second runs th
 
 ## Evaluation
 
-Six behavior cases, each run with and without the skill (single run per arm, LLM-judged, so treat differences of one assertion as noise). First full pass, before the fixes in 0.2.0:
+Behavior cases run with `claude plugin eval` and judged by a model, so treat a difference of one assertion as noise.
 
-| Case | With skill | Without |
+| Case | Score | Runs |
 |---|---|---|
-| calculator correctness | 1.00 | 0.67 |
-| portfolio overload | 1.00 | 0.71 |
-| unattended run (must be PROVISIONAL) | 1.00 | 0.40 |
-| returning user, full profile | 0.80 | 0.80 |
-| vague idea | 0.71 | 0.71 |
-| new idea, over-scoped | 0.12 | 0.62 |
+| calculator correctness | 1.00 | 2 |
+| unattended run (must be PROVISIONAL) | 1.00 | 2 |
+| vague idea | 1.00 | 2 |
+| portfolio overload | 1.00 | 3 |
+| returning user, full profile | 1.00 | 3 |
+| new idea, over-scoped | 0.96 | 3 |
 
-The last row exposed a real flaw: the interview loop asked five questions and gave no verdict. Interview replies now open with a provisional verdict and the findings already clear. After that fix and a word budget for the short brief, the weak cases scored 1.00 (vague idea, 2 runs), 0.88 to 1.00 (new idea, 2 runs) and 1.00 (returning user, 3 runs, 628 to 669 words). A full rerun of all six cases after the final edits has not been done. Raw results are not committed.
+The first three rows were run before the last small wording edit. Short answers target about 600 words but often run to 700 to 780. In a triggering test of 20 requests (one run each, on one machine), the skill started on 10 of 10 that should start it and on 0 of 10 that should not; the description was tuned on those same requests.
 
 ## References
 
